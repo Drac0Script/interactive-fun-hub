@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Fun Hub - Advanced</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r148/three.min.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+</head>
+<body>
+  <header>
+    <h1 class="animated-title">🎮 Interactive Fun Hub 🎨</h1>
+    <nav>
+      <ul>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#animations">Animations</a></li>
+        <li><a href="#scoreboard">Scoreboard</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="games">
+    <h2>Mini Games</h2>
+    <div class="game-gallery">
+      <div class="game-card" onclick="startMemoryGame()">🧠 Memory Game</div>
+      <div class="game-card" onclick="startPlatformer()">🕹️ Platformer</div>
+      <div class="game-card" onclick="startPuzzle()">🧩 Puzzle</div>
+      <div class="game-card" onclick="startSnake()">🐍 Snake</div>
+      <div class="game-card" onclick="startBreakout()">🧱 Breakout</div>
+    </div>
+  </section>
+
+  <section id="animations">
+    <h2>Animations Showcase</h2>
+    <canvas id="threeCanvas"></canvas>
+  </section>
+
+  <section id="scoreboard">
+    <h2>Scoreboard</h2>
+    <div id="scores"></div>
+  </section>
+
+  <footer>
+    <p>Made by Copilot & Albert John Almachar</p>
+  </footer>
+
+  <script src="backend/firebase-config.js"></script>
+  <script src="assets/scripts.js"></script>
+</body>
+</html>
